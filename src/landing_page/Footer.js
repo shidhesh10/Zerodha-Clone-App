@@ -2,7 +2,6 @@ import React from 'react';
 
 function Footer() {
     return ( 
-        <h1>
             <div className="container footer">
                 <div className="row">
                     <div className="col">
@@ -50,7 +49,6 @@ function Footer() {
 
                 </div>
             </div>
-        </h1>
      );
 }
 
