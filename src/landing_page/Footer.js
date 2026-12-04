@@ -5,8 +5,9 @@ import React from 'react';
 
 function Footer() {
     return ( 
-            <div className="container footer">
-                <div className="row">
+        <footer style={{backgroundColor: "rgb(240,240,240)"}}>
+            <div className="container footer border-top mt-5" >
+                <div className="row mt-5">
                     <div className="col">
                         <img src="media/images/logo.svg" alt="logo" style={{width:"50%"}}/>
                         <p style={{fontSize:"0.75rem", color:"rgb(134, 124, 124)", marginTop:"25px"}} className='muted'>
@@ -51,7 +52,7 @@ function Footer() {
                     </div>
 
                 </div>
-                <div className="d-flex flex-column" style={{color:"rgb(134, 124, 124)"}}>
+                <div className="mt-5 text-small text-muted d-flex flex-column" style={{color:"rgb(134, 124, 124)"}}>
                 <p style={{fontSize:"0.65rem"}}>Zerodha Broking Limited: Member of NSE, BSE, MCX & MSEI – SEBI Registration no.: INZ000031633 CDSL/NSDL: Depository services through Zerodha Broking Limited – SEBI Registration no.: IN-DP-431-2019, CIN: U65929KA2018PLC116815, Registered Address: #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School, J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any complaints pertaining to securities broking please write to complaints@zerodha.com, for DP related to dp@zerodha.com. Please ensure you carefully read the Risk Disclosure Document as prescribed by SEBI | ICF</p>
 
                 <p style={{fontSize:"0.65rem"}}>Procedure to file a complaint on SEBI SCORES/SMARTODR: Register on SCORES portal & SMARTODR. Mandatory details for filing complaints on SCORES: Name, PAN, Address, Mobile Number, E-mail ID. Benefits: Effective Communication, Speedy redressal of grievances</p>
@@ -70,6 +71,7 @@ function Footer() {
                 <p style={{fontSize:"0.65rem"}}>Fixed deposit products offered on this platform are third-party products (TPP) and are not Exchange traded products. These are offered through Blostem Fintech Private Limited. Zerodha Broking Limited (SEBI Registration No.: INZ000031633) is acting solely as a distributor for these products. Any disputes arising with respect to such distribution activity will not have access to SEBI SCORES/ODR, Exchange Investor Grievance Redressal Forum, or Arbitration mechanism. Fixed deposits are regulated by the Reserve Bank of India (RBI).</p>
                 </div>
             </div>
+        </footer>
      );
 }
 
