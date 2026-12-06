@@ -76,7 +76,7 @@ function Navbar() {
 
               <div className="col-3">
                 <Link to="#" style={{textDecoration:"none"}}>
-                  <img src="media/images/kite-connect6-logo.svg" alt="Kite connect logo" style={{width:"32%"}} />
+                  <img src="media/images/kite-connect-logo.svg" alt="Kite connect logo" style={{width:"32%"}} />
                   <h6>Kite Connect</h6>
                   <p>Trading APIs</p>
                 </Link>

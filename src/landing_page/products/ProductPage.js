@@ -16,8 +16,31 @@ function ProductPage() {
             learnMore="#" 
             googlePlay="#" 
             appStore="#"
- />
+            linkName1="Try Demo"
+            linkName2="Learn More"
+            />
+
             <RightSection />
+
+            <LeftSection 
+            imageURL="media/images/coin.png" 
+            productName="Coin" 
+            productDescription="Buy direct mutual funds online, commission-free, delivered directly to your Demat account. Enjoy the investment experience on your Android and iOS devices." 
+            tryDemo="#"
+            googlePlay="#" 
+            appStore="#"
+            linkName1="Coin"
+            />
+
+            <RightSection />
+
+            <LeftSection 
+            imageURL="media/images/varsity.png" 
+            productName="Varsity mobile" 
+            productDescription="An easy to grasp, collection of stock market lessons with in-depth coverage and illustrations. Content is broken down into bite-size cards to help you learn on the go." 
+            googlePlay="#" 
+            appStore="#"
+            />
             <Universe />
         </>
      );
