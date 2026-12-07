@@ -20,7 +20,13 @@ function ProductPage() {
             linkName2="Learn More"
             />
 
-            <RightSection />
+            <RightSection 
+            productName="Console"
+            learnMoreLink="#"
+            linkName1="Learn More"
+            imageURL="media/images/console.png"
+            productDescription="The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations."
+            />
 
             <LeftSection 
             imageURL="media/images/coin.png" 
@@ -32,7 +38,13 @@ function ProductPage() {
             linkName1="Coin"
             />
 
-            <RightSection />
+            <RightSection 
+            productName="Kite Connect API"
+            learnMoreLink="#"
+            linkName1="Kite Connect"
+            imageURL="media/images/kiteconnect.png"
+            productDescription="Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase."
+            />
 
             <LeftSection 
             imageURL="media/images/varsity.png" 
@@ -41,6 +53,10 @@ function ProductPage() {
             googlePlay="#" 
             appStore="#"
             />
+
+            <h2 className='fs-5 text-center fw-normal'>
+                Want to know more about our technology stack? Check out the <a href="#" className='text-decoration-none fw-medium'>Zerodha.tech</a> blog.
+            </h2>
             <Universe />
         </>
      );

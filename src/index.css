@@ -169,3 +169,18 @@ code {
     color: rgb(80, 75, 75);
     line-height: 35px;
 }
+
+.productImg {
+    width: 11rem;
+    max-width: 50%;
+}
+
+.productImgPara {
+    font-size: 0.70rem;
+    max-width: 60%;
+    margin: 10px auto 0;
+    color: rgb(119, 107, 107);
+    font-weight: 500;
+    text-align: center;
+    opacity: 0.75;
+}
