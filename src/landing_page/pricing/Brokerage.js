@@ -1,8 +1,14 @@
 import React from 'react';
+import EquityTable from './EquityTable'
+import CurrencyTable from './CurrencyTable'
+import CommodityTable from './CommodityTable'
+import USEquityTable from './USEquityTable'
 
 function Brokerage() {
     return ( 
-        <h1>Brokerage</h1>
+        <div className="container">
+            
+        </div>
      );
 }
 
