@@ -210,3 +210,33 @@ code {
     margin-bottom: 0;
     padding-left: 20px;
 }
+
+
+.brokerage-tabs {
+    width: 100%;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.brokerage-tabs .nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.brokerage-tabs .nav-link {
+    color: #666;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 12px 24px;
+    white-space: nowrap;
+}
+
+.brokerage-tabs .nav-link.active {
+    color: #387ed1;
+    border-bottom: 2px solid #387ed1;
+    background: transparent;
+}
+
+.brokerage-tabs .nav-link:hover {
+    color: #387ed1;
+}
