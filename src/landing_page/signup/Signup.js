@@ -6,9 +6,7 @@ import Footer from '../Footer';
 function Signup() {
     return ( 
         <>
-            <Navbar />
             <OpenAccount />
-            <Footer />
         </>
      );
 }
