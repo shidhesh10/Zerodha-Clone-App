@@ -220,7 +220,7 @@ code {
 .brokerage-tabs .nav {
     flex-wrap: nowrap;
     overflow-x: auto;
-    overflow-y: hidden;
+    overflow: hidden;
 }
 
 .brokerage-tabs .nav-link {
@@ -239,4 +239,21 @@ code {
 
 .brokerage-tabs .nav-link:hover {
     color: #387ed1;
+}
+
+.upfront-link:hover {
+    color: black;
+}
+
+.charges-explained {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.charges-explained-para {
+    font-size: 13px;
+}
+
+.charges-explained-para li {
+    margin-top: 10px;
 }
