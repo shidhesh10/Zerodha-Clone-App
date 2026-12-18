@@ -5,7 +5,6 @@ function Hero() {
     return (
         <section className="container-fluid bg-primary text-white py-4" id="supportHero">
 
-            {/* Header */}
             <div className="container">
                 <div className="d-flex justify-content-between align-items-center">
                     <h4 className="mb-0">Support Portal</h4>
@@ -16,7 +15,6 @@ function Hero() {
             <div className="container mt-5 pt-lg-4">
                 <div className="row g-5">
 
-                    {/* Search Section */}
                     <div className="col-12 col-lg-7">
                         <h1 className="fs-3 mb-4">
                             Search for an answer or browse help topics to create a ticket
@@ -36,7 +34,6 @@ function Hero() {
                         </div>
                     </div>
 
-                    {/* Featured Section */}
                     <div className="col-12 col-lg-5">
                         <h1 className="fs-3 mb-4">Featured</h1>
 
